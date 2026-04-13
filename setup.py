@@ -11,7 +11,7 @@ install_requires = [
 
 tests_require = [
     'coveralls==1.11.1',
-    'pytest==4.6.9',
+    'pytest==9.0.3',
     'pytest-cov==2.8.1',
     'mock==3.0.5',
     'vcrpy==3.0.0',
