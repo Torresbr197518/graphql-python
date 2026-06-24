@@ -14,7 +14,7 @@ tests_require = [
     'pytest==4.6.9',
     'pytest-cov==2.8.1',
     'mock==3.0.5',
-    'vcrpy==3.0.0',
+    'vcrpy==8.2.1',
 ]
 
 if sys.version_info > (3, 6):
